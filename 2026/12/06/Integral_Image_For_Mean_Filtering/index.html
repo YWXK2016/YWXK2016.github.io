@@ -28,7 +28,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://ywxk2016.github.io/img/covers/imageProcess.webp">
 <meta property="article:published_time" content="2026-12-06T02:40:34.000Z">
-<meta property="article:modified_time" content="2026-12-05T18:42:05.280Z">
+<meta property="article:modified_time" content="2026-12-05T19:01:07.300Z">
 <meta property="article:author" content="仰望星空">
 <meta property="article:tag" content="AVX2">
 <meta property="article:tag" content="均值滤波">
@@ -242,7 +242,7 @@
     height: 2.5rem;
     border: 2px solid rgba(255, 255, 255, 0.8);
     border-radius: 50%;
-    background: #fff url("/img/avatar.jpg?v=mxarepup7l") center / cover no-repeat;
+    background: #fff url("/img/avatar.jpg?v=mxas371hqwu") center / cover no-repeat;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.24);
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
@@ -811,7 +811,7 @@
 </tr>
 </tbody></table>
 <blockquote>
-<p>均值滤波效果如下（上左：输入图像，上中：中值滤波核大小为3x3，上右：中值滤波核大小为5x5，下左：中值滤波核大小为9x9，下中：中值滤波核大小为15x15，下右：中值滤波核大小为35x35）：</p>
+<p>均值滤波效果如下（上左：输入图像，上中：均值滤波核大小为3x3，上右：均值滤波核大小为5x5，下左：均值滤波核大小为9x9，下中：均值滤波核大小为15x15，下右：均值滤波核大小为35x35）：</p>
 </blockquote>
 <ul>
 <li>方法一：OpenCV</li>
@@ -830,7 +830,7 @@
 </ul>
 <p><img src="/img/post/0023_Integral_Image_For_Mean_Filtering/7.webp" srcset="/img/loading.gif" lazyload></p>
 <ul>
-<li><p>从测试结果可以看出，滤波核越大，中值滤波后的图像越模糊（平滑），因为中值滤波是低通滤波器，滤波核越大，对图像的平滑效果越明显。</p>
+<li><p>从测试结果可以看出，滤波核越大，均值滤波后的图像越模糊（平滑），因为均值滤波是低通滤波器，滤波核越大，对图像的平滑效果越明显。</p>
 </li>
 <li><p>从耗时统计来看，方法三和方法四的耗时基本不受滤波核大小影响，但是方法二使用纯手工for循环遍历实现的均值滤波明显随着滤波核的增大而变长，且与滤波核大小的平方成正比关系，可见使用积分图来加速均值滤波的效果是非常明显的。</p>
 </li>
